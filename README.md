@@ -21,6 +21,7 @@ It is a solid beginner-to-intermediate full-stack project that demonstrates prac
 - Role-based access control
 - Task CRUD functionality
 - Protected frontend routes
+- Interactive API documentation with Swagger / OpenAPI
 - Django REST API backend
 - React + Vite frontend
 
@@ -41,6 +42,19 @@ It is a solid beginner-to-intermediate full-stack project that demonstrates prac
 - JavaScript
 - Axios
 - React Router
+
+---
+
+## API Documentation
+
+Interactive API documentation is available using Swagger UI.
+
+After starting the Django backend server, you can access:
+
+- Swagger UI: `http://127.0.0.1:8000/api/docs/`
+- OpenAPI Schema: `http://127.0.0.1:8000/api/schema/`
+
+These docs can be used to explore request/response formats and test authentication and task CRUD endpoints directly from the browser.
 
 ---
 
